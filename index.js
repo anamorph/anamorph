@@ -5,9 +5,9 @@ const md = require("markdown-it")({
   });
   
   // details
-  const currentRole = "Senior Startups Solutions Architect, Middle East";
-  const currentCompany = "Amazon Web Services";
-  const currentCompanyUrl = "https://aws.amazon.com/aws-me/";
+  const currentRole = "VP, Product & Solutions Engineering EMEA & APAC";
+  const currentCompany = "Intuitive.ai";
+  const currentCompanyUrl = "https://intuitive.ai";
   const currentCountry = "Bahrain";
 
   const fs = require("fs");
